@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<robot name="flying_humanoid_quad_dual_arm_20261214" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:include filename="$(find flying_humanoid)/urdf/common.xacro" />
+  <xacro:include filename="$(find flying_humanoid)/urdf/quad_dual_arm_20261214/robot.urdf" />
+  <xacro:include filename="$(find flying_humanoid)/urdf/quad_dual_arm_20261214/actuator.urdf" />
+
+  <mujoco>
+    <default>
+      <joint damping="1.0" armature="0.01" />
+    </default>
+  </mujoco>
+
+  <xacro:arg name="hardware_motor_config" default="" />
+  <xacro:property name="hardware_motor_config_file" value="$(arg hardware_motor_config)" />
+  <m_f_rate value="${xacro.load_yaml(hardware_motor_config_file).motor_info.m_f_rate if hardware_motor_config_file else -0.0067}" />
+
+  <!-- For positive CAD gimbal angle, thrust tilts toward the mount +X.
+       The 1-DOF controller represents that direction as rotor_arm -Y. -->
+  <xacro:rotor_arm id="1" origin="0.0845 0.14636 0.16375" rpy="0 0 ${pi/2 -0.52360}" />
+  <xacro:rotor_arm id="2" origin="0.0845 -0.14636 0.16375" rpy="0 0 ${pi/2 -2.61800}" />
+  <xacro:rotor_arm id="3" origin="-0.0845 -0.14636 0.16375" rpy="0 0 ${pi/2 +2.61800}" />
+  <xacro:rotor_arm id="4" origin="-0.0845 0.14636 0.16375" rpy="0 0 ${pi/2 +0.52360}" />
+
+  <link name="root">
+    <xacro:virtual_inertial />
+  </link>
+  <joint name="root_joint" type="fixed">
+    <parent link="root" />
+    <child link="base_link" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+</robot>

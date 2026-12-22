@@ -1,0 +1,67 @@
+# Bench data: 20261203_f55apro3_tmotorat2317_5inch3wing (F55A Pro3, AT2317, 5-inch three-blade).
+# Each reference uses the supply setpoint and mean axial thrust at each valid PWM hold.
+# The inverse fit maps thrust/10 to PWM percent, with the 1900 us point fixed at 95%.
+# The lower PWM and force-landing values come from the existing controller setup.
+motor_info:
+  min_pwm: 0.505
+  max_pwm: 0.95
+  min_thrust: 0.0  # N
+  force_landing_thrust: 5.0  # N
+  m_f_rate: -0.007257  # m, shared slope with a fitted offset per voltage
+  pwm_conversion_mode: 1  # polynomial
+  vel_ref_num: 5
+
+  # 20261203_f55apro3_tmotorat2317_5inch3wing_252V.txt
+  # SHA-256 c3f64ab56f138fdffd0a5f2b6b8ac3bd61e76166e212a706852ca6c6ee7c604b
+  ref1:
+    voltage: 25.2
+    max_thrust: 16.723446  # N
+    polynominal4: 8.56951298
+    polynominal3: -32.36852364
+    polynominal2: 29.50396449
+    polynominal1: 27.05880280
+    polynominal0: 51.59613773
+
+  # 20261203_f55apro3_tmotorat2317_5inch3wing_242V.txt
+  # SHA-256 62278a339a80ee7391aceb9b0dc6832a0b877cd8dbf751c044cb7c0ff4d04cef
+  ref2:
+    voltage: 24.2
+    max_thrust: 14.955143  # N
+    polynominal4: 9.66766731
+    polynominal3: -33.93296901
+    polynominal2: 28.86045449
+    polynominal1: 29.32759164
+    polynominal0: 51.73160139
+
+  # 20261203_f55apro3_tmotorat2317_5inch3wing_232V.txt
+  # SHA-256 b899828d5738101d41e22e4aae30c517cec5d3d3da3e29b788eb41e309570236
+  ref3:
+    voltage: 23.2
+    max_thrust: 13.920621  # N
+    polynominal4: 14.58142119
+    polynominal3: -48.39944972
+    polynominal2: 40.39318628
+    polynominal1: 29.32178689
+    polynominal0: 51.71235659
+
+  # 20261203_f55apro3_tmotorat2317_5inch3wing_222V.txt
+  # SHA-256 077551763426e5b3374bfc2541a9846b5e8cfb53a9cd568759e08ccbcc388d74
+  ref4:
+    voltage: 22.2
+    max_thrust: 12.957584  # N
+    polynominal4: 10.58464731
+    polynominal3: -38.91319032
+    polynominal2: 32.27972036
+    polynominal1: 33.89267310
+    polynominal0: 51.70594999
+
+  # 20261203_f55apro3_tmotorat2317_5inch3wing_212V.txt
+  # SHA-256 995457c5d51c7591ba96898141c1746f63168d27c05a9ceeade3b83445d121f4
+  ref5:
+    voltage: 21.2
+    max_thrust: 11.890571  # N
+    polynominal4: 4.47552868
+    polynominal3: -24.45669595
+    polynominal2: 19.25024114
+    polynominal1: 40.58358603
+    polynominal0: 51.69570479

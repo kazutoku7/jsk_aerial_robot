@@ -1,0 +1,978 @@
+<?xml version="1.0"?>
+<!-- dynman_quad_dual_v1 CAD. Simulation assumes four identical rotor/gimbal modules. -->
+<robot name="flying_humanoid_quad_dual_arm_20261214">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0.00539476475354167 0.00732323066982359 0.0851058805167597" rpy="0.0 -0.0 0.0"/>
+      <mass value="1.0155082934184"/>
+      <inertia ixx="0.000696258708715687" ixy="2.72597540928677e-07" ixz="-4.14189057188672e-07" iyy="0.00028331863114354" iyz="-1.79863739561288e-07" izz="0.000810471154501846"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/base_link.dae"/>
+      </geometry>
+      <material name="__unnamed_material_1"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/base_link.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="gimbal1_link">
+    <inertial>
+      <origin xyz="-8.43575948235708e-05 0.0821227776305497 -0.000389984475179878" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.206571136496447"/>
+      <inertia ixx="0.000263166139667054" ixy="-1.47869231392075e-07" ixz="-1.00833611374293e-07" iyy="0.000185374558602788" iyz="-1.45754278213923e-07" izz="0.000366512732314072"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/gimbal1_link.dae"/>
+      </geometry>
+      <material name="__unnamed_material_2"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/gimbal1_link.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="thrust1">
+    <inertial>
+      <origin xyz="6.04739931854777e-06 -1.15318893424421e-05 -0.000507789706462203" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.00729298817442208"/>
+      <inertia ixx="3.42841929209112e-06" ixy="2.21967542991895e-09" ixz="-1.40925219450006e-10" iyy="3.4272445952046e-06" iyz="5.17917135143391e-10" izz="6.81657733060414e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/thrust1.dae"/>
+      </geometry>
+      <material name="__unnamed_material_3"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/thrust1.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="gimbal2_link">
+    <inertial>
+      <origin xyz="-8.42990858636577e-05 0.0821206370663564 -0.00038672407360163" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.206517282041123"/>
+      <inertia ixx="0.000263155885778538" ixy="-1.48178357475733e-07" ixz="-1.00727942305323e-07" iyy="0.000185364569463845" iyz="-1.45697747469415e-07" izz="0.000366491434534077"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/gimbal2_link.dae"/>
+      </geometry>
+      <material name="__unnamed_material_4"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/gimbal2_link.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="thrust2">
+    <inertial>
+      <origin xyz="7.24625484412275e-06 -8.35972067164681e-06 -0.000507069715257852" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.00728902527100156"/>
+      <inertia ixx="3.42508883422181e-06" ixy="-3.7087910251756e-09" ixz="5.65857700902574e-10" iyy="3.42283014666783e-06" iyz="3.65063802331395e-10" izz="6.80886690573393e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/thrust2.dae"/>
+      </geometry>
+      <material name="__unnamed_material_5"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/thrust2.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="lleg_link1">
+    <inertial>
+      <origin xyz="0.00373613281402704 -7.63278329429795e-17 -0.0122247267180572" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.00979862189013108"/>
+      <inertia ixx="1.13401894780692e-06" ixy="1.02175043228087e-22" ixz="-1.55552095180139e-21" iyy="2.67999985839357e-06" iyz="6.79835698308992e-23" izz="2.48302309178415e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lleg_link1.dae"/>
+      </geometry>
+      <material name="__unnamed_material_6"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lleg_link1.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="lleg_link2">
+    <inertial>
+      <origin xyz="0.00121779729336153 -0.000185357725082901 -0.0118603137318175" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.171467681502275"/>
+      <inertia ixx="4.33216587151279e-05" ixy="-2.01148664248758e-14" ixz="-7.8257576457919e-08" iyy="4.28359556124919e-05" iyz="-2.95357715215634e-09" izz="2.6907513379141e-05"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lleg_link2.dae"/>
+      </geometry>
+      <material name="__unnamed_material_7"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lleg_link2.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="lleg_link3">
+    <inertial>
+      <origin xyz="-3.55347262032124e-16 -3.46944695195361e-17 -0.0451765261612268" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0259013177728723"/>
+      <inertia ixx="1.36371387513421e-05" ixy="6.52664221755504e-21" ixz="-2.14736680013038e-21" iyy="8.00755776441514e-06" iyz="7.70009583595545e-21" izz="9.06689458441219e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lleg_link3.dae"/>
+      </geometry>
+      <material name="__unnamed_material_8"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lleg_link3.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="lleg_link4">
+    <inertial>
+      <origin xyz="-3.3226829219881e-11 0.000343045700662535 -0.0180270993215239" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.104676662488224"/>
+      <inertia ixx="2.65795041807224e-05" ixy="2.45659450233848e-14" ixz="1.17232770091346e-13" iyy="2.15032891223686e-05" iyz="-3.79683910579792e-08" izz="1.72526192993166e-05"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lleg_link4.dae"/>
+      </geometry>
+      <material name="__unnamed_material_9"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lleg_link4.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="lleg_link5">
+    <inertial>
+      <origin xyz="-0.000495973919942825 0.000495880350468748 -0.011999850209204" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.102451751318529"/>
+      <inertia ixx="2.59064755953605e-05" ixy="-6.19205842777724e-07" ixz="-1.04898525822318e-09" iyy="2.59065047441862e-05" iyz="-1.38652120930005e-09" izz="1.84144829325813e-05"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lleg_link5.dae"/>
+      </geometry>
+      <material name="__unnamed_material_10"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lleg_link5.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="lleg_link6">
+    <inertial>
+      <origin xyz="1.52447773859882e-10 -2.25734500536312e-11 -0.0179010408457836" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0105507218843963"/>
+      <inertia ixx="1.02387314052852e-06" ixy="-9.73392797543893e-15" ixz="-3.26470099900551e-16" iyy="2.63144399211797e-06" iyz="5.51347073155218e-19" izz="2.43642538296032e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lleg_link6.dae"/>
+      </geometry>
+      <material name="__unnamed_material_11"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lleg_link6.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="lfoot">
+    <inertial>
+      <origin xyz="-5.54569411226336e-17 -0.00300412353859044 0.00199769771003927" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0214784808160566"/>
+      <inertia ixx="6.45046881209431e-06" ixy="-2.76953827327448e-21" ixz="-8.71894061601892e-22" iyy="1.55176228617392e-05" iyz="7.29483035052561e-08" izz="2.18710186339895e-05"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lfoot.dae"/>
+      </geometry>
+      <material name="__unnamed_material_12"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/lfoot.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="rleg_link1">
+    <inertial>
+      <origin xyz="0.00373613281402704 -1.11022302462516e-16 -0.0122247267180572" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.00979862189013109"/>
+      <inertia ixx="1.13401894780692e-06" ixy="2.50309091929714e-23" ixz="9.53649489254726e-22" iyy="2.67999985839357e-06" iyz="-3.97995121375279e-22" izz="2.48302309178415e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rleg_link1.dae"/>
+      </geometry>
+      <material name="__unnamed_material_13"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rleg_link1.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="rleg_link2">
+    <inertial>
+      <origin xyz="0.00121779729336082 -0.000185357725083338 -0.0118603137318174" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.17146768150227"/>
+      <inertia ixx="4.33216587151279e-05" ixy="-2.01148362535307e-14" ixz="-7.82575764580554e-08" iyy="4.28359556124916e-05" iyz="-2.95357715217432e-09" izz="2.69075133791408e-05"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rleg_link2.dae"/>
+      </geometry>
+      <material name="__unnamed_material_14"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rleg_link2.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="rleg_link3">
+    <inertial>
+      <origin xyz="9.63313630253371e-17 -1.38777878078145e-17 -0.0451765261612268" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0259013177728723"/>
+      <inertia ixx="1.36371387513421e-05" ixy="-1.69949852026463e-21" ixz="2.26009990917976e-21" iyy="8.00755776441513e-06" iyz="8.87611808010014e-21" izz="9.06689458441218e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rleg_link3.dae"/>
+      </geometry>
+      <material name="__unnamed_material_15"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rleg_link3.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="rleg_link4">
+    <inertial>
+      <origin xyz="3.32290021778751e-11 -0.00034304570066096 -0.0180270993215238" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.104676662488237"/>
+      <inertia ixx="2.65795041807226e-05" ixy="2.45659004359092e-14" ixz="-1.17232399338468e-13" iyy="2.15032891223695e-05" iyz="3.79683910579686e-08" izz="1.72526192993173e-05"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rleg_link4.dae"/>
+      </geometry>
+      <material name="__unnamed_material_16"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rleg_link4.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="rleg_link5">
+    <inertial>
+      <origin xyz="0.000495973109815104 -0.000495880031064586 -0.0119998505114" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.102451753139719"/>
+      <inertia ixx="2.59064756040805e-05" ixy="-6.19205809905526e-07" ixz="1.04898526360169e-09" iyy="2.59065050219531e-05" iyz="1.38652120857607e-09" izz="1.84144832103465e-05"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rleg_link5.dae"/>
+      </geometry>
+      <material name="__unnamed_material_17"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rleg_link5.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="rleg_link6">
+    <inertial>
+      <origin xyz="-2.28224557308199e-17 -2.2573463931419e-11 -0.0179010408457838" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0105507218843962"/>
+      <inertia ixx="1.02387314052852e-06" ixy="-9.73392690170675e-15" ixz="-3.26471869392898e-16" iyy="2.63144399211796e-06" iyz="5.49879036659242e-19" izz="2.43642538296032e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rleg_link6.dae"/>
+      </geometry>
+      <material name="__unnamed_material_18"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rleg_link6.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="rfoot">
+    <inertial>
+      <origin xyz="-5.18790739534314e-17 0.0030041235385905 0.00199769771003933" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0214784808160566"/>
+      <inertia ixx="6.45046881209432e-06" ixy="1.61882844058492e-20" ixz="-2.61587878935233e-21" iyy="1.55176228617393e-05" iyz="-7.2948303505233e-08" izz="2.18710186339896e-05"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rfoot.dae"/>
+      </geometry>
+      <material name="__unnamed_material_19"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rfoot.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="fc">
+    <inertial>
+      <origin xyz="0.0187002711960796 0.00169857186960718 -0.00124990288626413" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0134869851248582"/>
+      <inertia ixx="1.81746685539355e-06" ixy="3.52111680831128e-09" ixz="2.41443527349352e-11" iyy="1.81309403255855e-06" iyz="-1.82051263141895e-10" izz="3.61332371662443e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/fc.dae"/>
+      </geometry>
+      <material name="__unnamed_material_20"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/fc.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="larm_link1">
+    <inertial>
+      <origin xyz="0.00792037124529468 1.93254632034874e-17 -1.38777878078145e-17" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.00769814721136318"/>
+      <inertia ixx="2.42397170333644e-06" ixy="-2.46238657747088e-22" ixz="9.69551647198239e-23" iyy="1.01893339804163e-06" iyz="-1.12361856459179e-21" izz="2.62094846994586e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/larm_link1.dae"/>
+      </geometry>
+      <material name="__unnamed_material_21"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/larm_link1.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="larm_link2">
+    <inertial>
+      <origin xyz="0.000348780437813289 -8.24990076253584e-12 -0.0144492183436864" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0503612676501403"/>
+      <inertia ixx="1.09898136471962e-05" ixy="1.68682918727963e-18" ixz="-2.11350521188325e-09" iyy="1.31629583546844e-05" iyz="-1.06596590842535e-13" izz="8.49480815046821e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/larm_link2.dae"/>
+      </geometry>
+      <material name="__unnamed_material_22"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/larm_link2.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="larm_link3">
+    <inertial>
+      <origin xyz="-0.011427759801863 -1.00697466874633e-05 -0.00158285017482978" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0477313625294117"/>
+      <inertia ixx="7.72752169318843e-06" ixy="-4.40820325957043e-09" ixz="-9.51937277600043e-08" iyy="1.20157719591366e-05" iyz="-5.23305246449478e-09" izz="1.17770207417681e-05"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/larm_link3.dae"/>
+      </geometry>
+      <material name="__unnamed_material_23"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/larm_link3.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="larm_link4">
+    <inertial>
+      <origin xyz="8.61023499381227e-06 -0.000402913754419879 -0.0674609490926227" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0558222209008587"/>
+      <inertia ixx="1.56811468696207e-05" ixy="-5.23306086402394e-09" ixz="4.40820055072712e-09" iyy="1.39599713312846e-05" iyz="2.55503272044306e-07" izz="8.43434710195658e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/larm_link4.dae"/>
+      </geometry>
+      <material name="__unnamed_material_24"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/larm_link4.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="larm_ee"/>
+  <link name="rarm_link1">
+    <inertial>
+      <origin xyz="0.00792037124529468 3.65806384280203e-18 0.0" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0076981472113632"/>
+      <inertia ixx="2.42397170333644e-06" ixy="1.53567963734128e-21" ixz="-2.27277416031395e-22" iyy="1.01893339804163e-06" iyz="3.57515826457546e-21" izz="2.62094846994585e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rarm_link1.dae"/>
+      </geometry>
+      <material name="__unnamed_material_25"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rarm_link1.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="rarm_link2">
+    <inertial>
+      <origin xyz="0.00034878043781329 -8.25008117377735e-12 -0.0144492183436865" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0503612676501403"/>
+      <inertia ixx="1.09898136471962e-05" ixy="1.68654799472846e-18" ixz="-2.11350521188352e-09" iyy="1.31629583546844e-05" iyz="-1.0659659060541e-13" izz="8.49480815046821e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rarm_link2.dae"/>
+      </geometry>
+      <material name="__unnamed_material_26"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rarm_link2.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="rarm_link3">
+    <inertial>
+      <origin xyz="-0.011427759801863 -1.00697466875188e-05 -0.00158285017482973" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0477313625294117"/>
+      <inertia ixx="7.72752169318842e-06" ixy="-4.40820325958576e-09" ixz="-9.5193727759994e-08" iyy="1.20157719591366e-05" iyz="-5.23305246449772e-09" izz="1.17770207417681e-05"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rarm_link3.dae"/>
+      </geometry>
+      <material name="__unnamed_material_27"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rarm_link3.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="rarm_link4">
+    <inertial>
+      <origin xyz="-8.61023499396804e-06 0.000402913754419712 -0.0224609490926227" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.0558222209008587"/>
+      <inertia ixx="1.56811468696207e-05" ixy="-5.23306086401888e-09" ixz="-4.40820055076219e-09" iyy="1.39599713312846e-05" iyz="-2.55503272044315e-07" izz="8.43434710195657e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rarm_link4.dae"/>
+      </geometry>
+      <material name="__unnamed_material_28"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/rarm_link4.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="rarm_ee"/>
+  <link name="gimbal3_link">
+    <inertial>
+      <origin xyz="-8.43566031668991e-05 0.0821227752204097 -0.000389984730861132" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.206571150974577"/>
+      <inertia ixx="0.000263166163770512" ixy="-1.47867295692475e-07" ixz="-1.00831792895419e-07" iyy="0.000185374549896901" iyz="-1.45759359464625e-07" izz="0.000366512749378999"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/gimbal3_link.dae"/>
+      </geometry>
+      <material name="__unnamed_material_29"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/gimbal3_link.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="thrust3">
+    <inertial>
+      <origin xyz="-1.15310125084719e-05 -6.0471764377068e-06 -0.000507789757656751" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.00729298846366528"/>
+      <inertia ixx="3.42724460956901e-06" ixy="-2.21970840494112e-09" ixz="5.17926141797319e-10" iyy="3.42841945238268e-06" iyz="1.40929155828308e-10" izz="6.8165775026465e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/thrust3.dae"/>
+      </geometry>
+      <material name="__unnamed_material_30"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/thrust3.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="gimbal4_link">
+    <inertial>
+      <origin xyz="-8.43565468142708e-05 0.0821227776356455 -0.000389984213374855" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.206571129162612"/>
+      <inertia ixx="0.000263166138208687" ixy="-1.47866549712626e-07" ixz="-1.0083129435944e-07" iyy="0.000185374550071287" iyz="-1.45753703160044e-07" izz="0.000366512723721069"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/gimbal4_link.dae"/>
+      </geometry>
+      <material name="__unnamed_material_31"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/gimbal4_link.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <link name="thrust4">
+    <inertial>
+      <origin xyz="8.35745217318904e-06 7.37981432968882e-06 -0.000507049483050886" rpy="0.0 -0.0 0.0"/>
+      <mass value="0.00728903342095303"/>
+      <inertia ixx="3.42271184281386e-06" ixy="3.75357256389271e-09" ixz="-3.61267738011158e-10" iyy="3.42512495615505e-06" iyz="5.80813305909951e-10" izz="6.80878516071325e-06"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/thrust4.dae"/>
+      </geometry>
+      <material name="__unnamed_material_32"/>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://flying_humanoid/meshes/quad_dual_arm_20261214/thrust4.stl"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+    </collision>
+  </link>
+  <joint name="gimbal1" type="revolute">
+    <dynamics damping="0.9" friction="0.05"/>
+    <limit effort="10.0" velocity="0.5" lower="-3.14" upper="3.14"/>
+    <parent link="base_link"/>
+    <child link="gimbal1_link"/>
+    <axis xyz="0. 1. 0."/>
+    <origin xyz="0.0845 0.14636 0.16375" rpy="-0.0 -0.0 -0.5236000000000001"/>
+  </joint>
+  <joint name="rotor1" type="continuous">
+    <limit effort="100" velocity="1000" lower="0" upper="20"/>
+    <parent link="gimbal1_link"/>
+    <child link="thrust1"/>
+    <axis xyz="0 0 1"/>
+    <origin xyz="0.0 0.0905 0.021125" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="gimbal2" type="revolute">
+    <dynamics damping="0.9" friction="0.05"/>
+    <limit effort="10.0" velocity="0.5" lower="-3.14" upper="3.14"/>
+    <parent link="base_link"/>
+    <child link="gimbal2_link"/>
+    <axis xyz="0. 1. 0."/>
+    <origin xyz="0.0845 -0.14636 0.16375" rpy="0.0 -0.0 -2.618"/>
+  </joint>
+  <joint name="rotor2" type="continuous">
+    <limit effort="100" velocity="1000" lower="0" upper="20"/>
+    <parent link="gimbal2_link"/>
+    <child link="thrust2"/>
+    <axis xyz="0 0 -1"/>
+    <origin xyz="0.0 0.0905 0.021125" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="lleg_joint1" type="revolute">
+    <dynamics damping="0.9" friction="0.05"/>
+    <limit effort="10.0" velocity="0.5" lower="-3.14" upper="3.14"/>
+    <parent link="base_link"/>
+    <child link="lleg_link1"/>
+    <axis xyz="0. 0. 1."/>
+    <origin xyz="0.0 0.04 -0.0375" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="lleg_joint2" type="revolute">
+    <limit effort="1.8" velocity="6.0" lower="-3.14" upper="3.14"/>
+    <parent link="lleg_link1"/>
+    <child link="lleg_link2"/>
+    <axis xyz="1. 0. 0."/>
+    <origin xyz="-0.0205 0.0 -0.028" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="lleg_joint3" type="revolute">
+    <limit effort="1.8" velocity="6.0" lower="-3.14" upper="3.14"/>
+    <parent link="lleg_link2"/>
+    <child link="lleg_link3"/>
+    <axis xyz="0. 1. 0."/>
+    <origin xyz="0.02005 0.0 -0.00025" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="lleg_joint4" type="revolute">
+    <limit effort="1.5" velocity="6.0" lower="-3.14" upper="3.14"/>
+    <parent link="lleg_link3"/>
+    <child link="lleg_link4"/>
+    <axis xyz="0. 1. 0."/>
+    <origin xyz="0.0 0.0 -0.083" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="lleg_joint5" type="revolute">
+    <limit effort="1.8" velocity="6.0" lower="-3.14" upper="3.14"/>
+    <parent link="lleg_link4"/>
+    <child link="lleg_link5"/>
+    <axis xyz="0. 1. 0."/>
+    <origin xyz="0.0 0.0 -0.0685" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="lleg_joint6" type="revolute">
+    <limit effort="1.8" velocity="6.0" lower="-3.14" upper="3.14"/>
+    <parent link="lleg_link5"/>
+    <child link="lleg_link6"/>
+    <axis xyz="1. 0. 0."/>
+    <origin xyz="0.0 0.0 -0.024" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="lfoot_joint" type="fixed">
+    <limit effort="0.0" velocity="0.0"/>
+    <parent link="lleg_link6"/>
+    <child link="lfoot"/>
+    <axis xyz="0. 0. 0."/>
+    <origin xyz="0.0 0.012 -0.033" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="rleg_joint1" type="revolute">
+    <limit effort="1.5" velocity="6.0" lower="-3.14" upper="3.14"/>
+    <parent link="base_link"/>
+    <child link="rleg_link1"/>
+    <axis xyz="0. 0. 1."/>
+    <origin xyz="0.0 -0.04 -0.0375" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="rleg_joint2" type="revolute">
+    <limit effort="1.8" velocity="6.0" lower="-3.14" upper="3.14"/>
+    <parent link="rleg_link1"/>
+    <child link="rleg_link2"/>
+    <axis xyz="1. 0. 0."/>
+    <origin xyz="-0.0205 0.0 -0.028" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="rleg_joint3" type="revolute">
+    <limit effort="1.8" velocity="6.0" lower="-3.14" upper="3.14"/>
+    <parent link="rleg_link2"/>
+    <child link="rleg_link3"/>
+    <axis xyz="0. 1. 0."/>
+    <origin xyz="0.02005 0.0 -0.00025" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="rleg_joint4" type="revolute">
+    <limit effort="1.5" velocity="6.0" lower="-3.14" upper="3.14"/>
+    <parent link="rleg_link3"/>
+    <child link="rleg_link4"/>
+    <axis xyz="0. 1. 0."/>
+    <origin xyz="0.0 0.0 -0.083" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="rleg_joint5" type="revolute">
+    <limit effort="1.8" velocity="6.0" lower="-3.14" upper="3.14"/>
+    <parent link="rleg_link4"/>
+    <child link="rleg_link5"/>
+    <axis xyz="0. 1. 0."/>
+    <origin xyz="0.0 0.0 -0.0685" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="rleg_joint6" type="revolute">
+    <limit effort="1.8" velocity="6.0" lower="-3.14" upper="3.14"/>
+    <parent link="rleg_link5"/>
+    <child link="rleg_link6"/>
+    <axis xyz="1. 0. 0."/>
+    <origin xyz="0.0 0.0 -0.024" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="rfoot_joint" type="fixed">
+    <limit effort="0.0" velocity="0.0"/>
+    <parent link="rleg_link6"/>
+    <child link="rfoot"/>
+    <axis xyz="0. 0. 0."/>
+    <origin xyz="0.0 -0.012 -0.033" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="fc_joint" type="fixed">
+    <limit effort="0.0" velocity="0.0"/>
+    <parent link="base_link"/>
+    <child link="fc"/>
+    <axis xyz="0. 0. 0."/>
+    <origin xyz="-0.0173 -0.0011 0.057927" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="larm_joint1" type="revolute">
+    <limit effort="1.5" velocity="0.6" lower="-1.57" upper="1.57"/>
+    <parent link="base_link"/>
+    <child link="larm_link1"/>
+    <axis xyz="1. 0. 0."/>
+    <origin xyz="0.0 0.082 0.07525" rpy="0.0 -0.0 1.5708"/>
+  </joint>
+  <joint name="larm_joint2" type="revolute">
+    <limit effort="1.5" velocity="0.6" lower="-1.57" upper="1.57"/>
+    <parent link="larm_link1"/>
+    <child link="larm_link2"/>
+    <axis xyz="1. 0. 0."/>
+    <origin xyz="0.028 0.0 0.0" rpy="0.0 -0.0 -1.5708"/>
+  </joint>
+  <joint name="larm_joint3" type="revolute">
+    <limit effort="1.5" velocity="0.6" lower="-1.57" upper="1.57"/>
+    <parent link="larm_link2"/>
+    <child link="larm_link3"/>
+    <axis xyz="0. 0. 1."/>
+    <origin xyz="0.0 0.0 -0.0595" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="larm_joint4" type="revolute">
+    <limit effort="1.5" velocity="0.6" lower="-1.57" upper="1.57"/>
+    <parent link="larm_link3"/>
+    <child link="larm_link4"/>
+    <axis xyz="0. 1. 0."/>
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="larm_ee_joint" type="fixed">
+    <limit effort="0.0" velocity="0.0"/>
+    <parent link="larm_link4"/>
+    <child link="larm_ee"/>
+    <axis xyz="0. 0. 0."/>
+    <origin xyz="0.0 0.0 -0.1605" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="rarm_joint1" type="revolute">
+    <limit effort="1.5" velocity="0.6" lower="-1.57" upper="1.57"/>
+    <parent link="base_link"/>
+    <child link="rarm_link1"/>
+    <axis xyz="1. 0. 0."/>
+    <origin xyz="0.0 -0.082 0.07525" rpy="0.0 -0.0 -1.5708"/>
+  </joint>
+  <joint name="rarm_joint2" type="revolute">
+    <limit effort="1.5" velocity="0.6" lower="-1.57" upper="1.57"/>
+    <parent link="rarm_link1"/>
+    <child link="rarm_link2"/>
+    <axis xyz="1. 0. 0."/>
+    <origin xyz="0.028 0.0 0.0" rpy="0.0 -0.0 1.5708"/>
+  </joint>
+  <joint name="rarm_joint3" type="revolute">
+    <limit effort="1.5" velocity="0.6" lower="-1.57" upper="1.57"/>
+    <parent link="rarm_link2"/>
+    <child link="rarm_link3"/>
+    <axis xyz="0. 0. 1."/>
+    <origin xyz="0.0 0.0 -0.0595" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="rarm_joint4" type="revolute">
+    <limit effort="1.5" velocity="0.6" lower="-1.57" upper="1.57"/>
+    <parent link="rarm_link3"/>
+    <child link="rarm_link4"/>
+    <axis xyz="0. 1. 0."/>
+    <origin xyz="0.0 0.0 -0.045" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="rarm_ee_joint" type="fixed">
+    <limit effort="0.0" velocity="0.0"/>
+    <parent link="rarm_link4"/>
+    <child link="rarm_ee"/>
+    <axis xyz="0. 0. 0."/>
+    <origin xyz="0.0 0.0 -0.1155" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="gimbal3" type="revolute">
+    <dynamics damping="0.9" friction="0.05"/>
+    <limit effort="10.0" velocity="0.5" lower="-3.14" upper="3.14"/>
+    <parent link="base_link"/>
+    <child link="gimbal3_link"/>
+    <axis xyz="0. 1. 0."/>
+    <origin xyz="-0.0845 -0.14636 0.16375" rpy="0.0 -0.0 2.618"/>
+  </joint>
+  <joint name="rotor3" type="continuous">
+    <limit effort="100" velocity="1000" lower="0" upper="20"/>
+    <parent link="gimbal3_link"/>
+    <child link="thrust3"/>
+    <axis xyz="0 0 1"/>
+    <origin xyz="0.0 0.0905 0.021125" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <joint name="gimbal4" type="revolute">
+    <dynamics damping="0.9" friction="0.05"/>
+    <limit effort="10.0" velocity="0.5" lower="-3.14" upper="3.14"/>
+    <parent link="base_link"/>
+    <child link="gimbal4_link"/>
+    <axis xyz="0. 1. 0."/>
+    <origin xyz="-0.0845 0.14636 0.16375" rpy="0.0 -0.0 0.5236000000000001"/>
+  </joint>
+  <joint name="rotor4" type="continuous">
+    <limit effort="100" velocity="1000" lower="0" upper="20"/>
+    <parent link="gimbal4_link"/>
+    <child link="thrust4"/>
+    <axis xyz="0 0 -1"/>
+    <origin xyz="0.0 0.0905 0.021125" rpy="0.0 -0.0 0.0"/>
+  </joint>
+  <material name="__unnamed_material_1">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_2">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_3">
+    <color rgba="0.49803922 0.49803922 0.49803922 1.        "/>
+  </material>
+  <material name="__unnamed_material_4">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_5">
+    <color rgba="0.49803922 0.49803922 0.49803922 1.        "/>
+  </material>
+  <material name="__unnamed_material_6">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_7">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_8">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_9">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_10">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_11">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_12">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_13">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_14">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_15">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_16">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_17">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_18">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_19">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_20">
+    <color rgba="1. 1. 1. 1."/>
+  </material>
+  <material name="__unnamed_material_21">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_22">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_23">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_24">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_25">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_26">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_27">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_28">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_29">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_30">
+    <color rgba="0.49803922 0.49803922 0.49803922 1.        "/>
+  </material>
+  <material name="__unnamed_material_31">
+    <color rgba="0.75294118 0.75294118 0.75294118 1.        "/>
+  </material>
+  <material name="__unnamed_material_32">
+    <color rgba="0.49803922 0.49803922 0.49803922 1.        "/>
+  </material>
+</robot>

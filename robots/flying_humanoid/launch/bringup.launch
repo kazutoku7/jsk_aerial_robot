@@ -9,13 +9,18 @@
   <arg name="realtime" default="1.0" />
   <arg name="robot_id" default="" />
   <arg name="robot_ns" value="flying_humanoid$(arg robot_id)" />
-  <!-- bi or tri_single_arm_v1 -->
+  <!-- Airframe variant shared by config/, robots/, launch/include/, and mujoco/. -->
   <arg name="airframe" default="bi" />
   <arg name="config_dir" default="$(find flying_humanoid)/config" />
   <arg name="airframe_config_dir" default="$(arg config_dir)/$(arg airframe)" />
   <arg name="robot_model" default="$(find flying_humanoid)/robots/$(arg airframe)/robot.urdf.xacro" />
   <arg name="mujoco_model" default="$(find flying_humanoid)/mujoco/$(arg airframe)/robot.xml" />
-  <arg name="servo_config" default="$(arg airframe_config_dir)/Servo.yaml" />
+  <!-- Quad hardware requires a calibrated servo map. -->
+  <arg name="quad_hardware" value="$(eval arg('airframe') == 'quad_dual_arm_20261214' and arg('real_machine'))" />
+  <arg name="servo_config" if="$(arg quad_hardware)" doc="Path to the calibrated quad hardware servo map" />
+  <arg name="servo_config" unless="$(arg quad_hardware)"
+       default="$(eval arg('airframe_config_dir') + ('/Servo_sim.yaml' if arg('airframe') == 'quad_dual_arm_20261214' else '/Servo.yaml'))" />
+  <arg name="motor_config" value="$(eval (arg('airframe_config_dir') if arg('quad_hardware') else arg('config_dir')) + '/MotorInfo.yaml')" />
   <!-- False: fly with the gimbalrotor controller, True: walk with the trajectories planned by walk_planner -->
   <arg name="walk" default="False" />
 
@@ -33,7 +38,7 @@
     <rosparam file="$(arg config_dir)/RobotModel.yaml" command="load" />
 
     ###########  Motor Config  ###########
-    <rosparam file="$(arg config_dir)/MotorInfo.yaml" command="load" />
+    <rosparam file="$(arg motor_config)" command="load" />
 
     ###########  Servo Config  ###########
     <rosparam file="$(arg servo_config)" command="load" />
@@ -75,6 +80,7 @@
   <include file="$(find aerial_robot_model)/launch/aerial_robot_model.launch" >
     <arg name="headless" value="$(arg headless)" />
     <arg name="robot_model" value="$(arg robot_model)" />
+    <arg name="model_options" if="$(arg quad_hardware)" value="'hardware_motor_config:=$(arg motor_config)'" />
     <arg name="robot_ns" value="$(arg robot_ns)" />
     <arg name="rviz_config" value="$(arg config_dir)/rviz_config" />
     <arg name="rviz_init_pose" value="$(arg airframe_config_dir)/RvizInit.yaml" />
