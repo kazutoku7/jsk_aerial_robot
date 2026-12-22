@@ -12,7 +12,6 @@ motor_info:
   vel_ref_num: 5
 
   # 20261203_f55apro3_tmotorat2317_5inch3wing_252V.txt
-  # SHA-256 c3f64ab56f138fdffd0a5f2b6b8ac3bd61e76166e212a706852ca6c6ee7c604b
   ref1:
     voltage: 25.2
     max_thrust: 16.723446  # N
@@ -23,7 +22,6 @@ motor_info:
     polynominal0: 51.59613773
 
   # 20261203_f55apro3_tmotorat2317_5inch3wing_242V.txt
-  # SHA-256 62278a339a80ee7391aceb9b0dc6832a0b877cd8dbf751c044cb7c0ff4d04cef
   ref2:
     voltage: 24.2
     max_thrust: 14.955143  # N
@@ -34,7 +32,6 @@ motor_info:
     polynominal0: 51.73160139
 
   # 20261203_f55apro3_tmotorat2317_5inch3wing_232V.txt
-  # SHA-256 b899828d5738101d41e22e4aae30c517cec5d3d3da3e29b788eb41e309570236
   ref3:
     voltage: 23.2
     max_thrust: 13.920621  # N
@@ -45,7 +42,6 @@ motor_info:
     polynominal0: 51.71235659
 
   # 20261203_f55apro3_tmotorat2317_5inch3wing_222V.txt
-  # SHA-256 077551763426e5b3374bfc2541a9846b5e8cfb53a9cd568759e08ccbcc388d74
   ref4:
     voltage: 22.2
     max_thrust: 12.957584  # N
@@ -56,7 +52,6 @@ motor_info:
     polynominal0: 51.70594999
 
   # 20261203_f55apro3_tmotorat2317_5inch3wing_212V.txt
-  # SHA-256 995457c5d51c7591ba96898141c1746f63168d27c05a9ceeade3b83445d121f4
   ref5:
     voltage: 21.2
     max_thrust: 11.890571  # N
